@@ -1,0 +1,14 @@
+# Colorized Git branch prompt (BOLD)
+parse_git_branch() {
+    git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+}
+
+# Color codes (BOLD)
+GREEN='\[\e[01;32m\]'    # Bold green
+BLUE='\[\e[01;34m\]'     # Bold blue
+YELLOW='\[\e[01;33m\]'   # Bold yellow
+RESET='\[\e[00m\]'       # Reset (removes bold and color)
+
+# Final prompt
+PS1="${GREEN}\u@\h${RESET}:${BLUE}\w${YELLOW}\$(parse_git_branch)${RESET}\$ "
+
