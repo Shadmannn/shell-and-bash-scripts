@@ -138,7 +138,7 @@ nano ~/.bashrc
 ```
 ### Step 3: Paste the code that you copied
 
-i. Paste it at the end  
+i. Paste it at the end (Press `Ctrl + Shift + V`)  
 ii. Press `Ctrl+S`  
 iii. Press `Ctrl+X`
 
