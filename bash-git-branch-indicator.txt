@@ -1,3 +1,6 @@
+# For usage instructions and details on this customization snippet, please check README.md.
+# Script #4 in README 
+
 # Colorized Git branch prompt (BOLD)
 parse_git_branch() {
     git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
