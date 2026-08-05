@@ -110,3 +110,40 @@ chmod +x run.sh
 ```bash
 ./run.sh
 ```
+
+---
+
+## 4. bash-git-branch-indicator
+
+**A Bash script snippet that displays your active Git branch in your terminal prompt.**
+
+**It will work on distros where Bash is the default shell (Ubuntu, Kubuntu, Arch, Fedora, Debian, Linux Mint, Manjaro, openSUSE, etc.).**
+
+### What it does:
+* Automatically detects if your directory is a Git repository.
+* Shows the current branch name in bold yellow text next to your path.
+* Colors your user/hostname (bold green) and path (bold blue).
+
+**Why use this?**
+Instantly see which branch you are on without typing `git status`.
+
+## How to Install
+
+### Step 1: Copy the code from "bash-git-branch-indicator.txt"
+
+### Step 2: Edit bashrc
+
+```bash
+nano ~/.bashrc
+```
+### Step 3: Paste the code that you copied
+
+i. Paste it at the end
+ii. Press "Ctrl + S"
+iii. Press "Ctrl + X"
+
+### Step 4: Apply changes
+
+```bash
+source ~/.bashrc
+```
