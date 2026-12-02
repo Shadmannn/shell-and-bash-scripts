@@ -1,7 +1,5 @@
 # Collection of useful shell/bash scripts for Linux systems.
 
----
-
 ## Why This Repository?
 
 I created this repository to share useful shell scripts that solve common Linux problems. Instead of searching for solutions every time, I keep all my scripts in one place.
