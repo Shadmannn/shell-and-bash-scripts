@@ -56,7 +56,7 @@ sudo ./keyboard-reset.sh
 
 **You don't have to run this every time!** Just run it once and the problem should be gone. If not, run it again.
 
-[⬆ Back to Table of Contents](#table-of-contents)
+[Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -88,7 +88,7 @@ chmod +x up.sh
 ./up.sh
 ```
 
-[⬆ Back to Table of Contents](#table-of-contents)
+[Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -128,7 +128,7 @@ chmod +x run.sh
 ./run.sh
 ```
 
-[⬆ Back to Table of Contents](#table-of-contents)
+[Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -169,4 +169,4 @@ nano ~/.bashrc
 source ~/.bashrc
 ```
 
-[⬆ Back to Table of Contents](#table-of-contents)
+[Back to Table of Contents](#table-of-contents)
