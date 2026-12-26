@@ -96,17 +96,22 @@ chmod +x up.sh
 
 **Script link:** [run.sh](./run.sh)
 
-**Interactive compilation and execution script for multi-language projects**
+**Interactive compile and run script for practice and competitive programming**
 
-**Works in every Linux distro!**
+**Works on most Linux distros!**
 
 **What it does:**
-- Prompts for directory location, file name, language, and compiler
-- Supports Java, C, C++, and Python with sensible default compilers
-- Handles automatic compilation and execution in a single step
-- Validates directory paths and file existence to prevent runtime errors
+- Asks for the source directory, then the language (C, C++, Python or Java)
+- Checks for the compiler or interpreter, and asks before installing it if missing
+- Lists the matching source files so you can pick one by number
+- Compiles and runs in a single step
+- Offers to run the same file again the next time you start it from the same folder
 
-**Why use this?** Instead of manually switching directories, compiling files, and executing binaries with separate commands, just run one script!
+**Why use this?** When you're solving problems, you shouldn't have to think about compile commands. Pick your file and run it.
+
+**Note:** Meant for simple programs. For C and C++, it compiles only the selected file. Automatic installation supports `apt`, `dnf`, `yum`, `pacman`, `zypper`, `apk` and `xbps`.
+
+> **AI assistance:** The idea and feature plan are mine. The code, including the first version, was written with AI. The current version was rewritten by Claude (Anthropic).
 
 ### How to copy directory paths from File Managers
 
